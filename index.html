@@ -153,7 +153,7 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--soft);padding:1px
 <section class="panel" id="overview">
   <div class="eyebrow">01 · Overview</div>
   <h1>腸道菌相能區分阿茲海默症嗎？</h1>
-  <p class="lede">以重慶大坪醫院團隊公開的 16S rRNA 糞便定序資料（Zhuang et al. 2018，BioProject PRJNA554111）為材料，比較 43 位阿茲海默症（AD）病人與 43 位認知正常對照者。從 OTU 表出發，依序完成多樣性分析、分類學比較與隨機森林分類。頁面上每個數字都由原始 OTU 計數重新計算，圖表可以切換指標、篩選與縮放。</p>
+  <p class="lede">以重慶大坪醫院團隊公開的 16S rRNA 糞便定序資料（Zhuang et al. 2018，BioProject PRJNA554111）為材料，比較 43 位阿茲海默症（AD）病人與 43 位認知正常對照者。</p>
   <div class="tiles" id="tiles"></div>
 
   <h3 class="mt2">分析流程（點選展開）</h3>
@@ -216,7 +216,7 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--soft);padding:1px
 <section class="panel" id="beta-diversity">
   <div class="eyebrow">03 · Beta diversity</div>
   <h2>兩組人的菌相組成整體有沒有不同？</h2>
-  <p class="lede">計算每兩個樣本之間的距離，再用主座標分析（PCoA）投影到 2–3 個軸上。每個點是一個人，距離越近代表菌相越像。可切換距離、上色方式與 2D/3D，3D 圖可以拖曳旋轉。<br><span style="font-size:13px">這份 OTU 表很稀疏（一半以上的 OTU 只出現在不到 3% 的樣本），在 OTU 層級幾乎每兩人都「完全不同」（平均 Bray-Curtis ≈ 0.98），所以 beta 多樣性改在<b>菌屬層級</b>計算。</span></p>
+  <p class="lede">計算每兩個樣本之間的距離，再用主座標分析（PCoA）投影到 2–3 個軸上。每個點是一個人，距離越近代表菌相越像。可切換距離、上色方式與 2D/3D，3D 圖可以拖曳旋轉。</p>
   <div class="grid g3 mt">
     <div class="card"><div class="fcard-like"><b>Bray-Curtis 距離</b><div class="fx" style="font-family:'Times New Roman',serif;font-style:italic;color:var(--accent);margin:4px 0">BC = 1 − 2Σmin(x<sub>i</sub>, y<sub>i</sub>) / (Σx<sub>i</sub> + Σy<sub>i</sub>)</div><div style="font-size:12.5px;color:var(--ink-2)">同時考慮「有沒有」與「有多少」。0 = 完全相同，1 = 完全不同。</div></div></div>
     <div class="card"><b>Jaccard 距離</b><div style="font-family:'Times New Roman',serif;font-style:italic;color:var(--accent);margin:4px 0">J = 1 − |A ∩ B| / |A ∪ B|</div><div style="font-size:12.5px;color:var(--ink-2)">只看菌屬有或沒有，不考慮豐度，對稀有菌比較敏感。</div></div>
